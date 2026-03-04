@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EJERCICIO 3: JAVASCRIPT</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <div class="gridcontainer">
+
+        <div class="top-left">
+            <h1>CONCATENAR</h1>
+            
+            <div class="text">
+
+                <label for="concat1"><p>CADENA 1</p></label>
+                <input type="text" id="concat1">
+                
+                <label for="concat2"><p>CADENA 2</p></label>
+                <input type="text" id="concat2">
+                
+                <button type="button" onclick="ConcatFunction()">GO!</button>
+
+                <p id="concat-output"></p>
+
+            </div>
+        </div>
+
+        <div class="top-right">
+            <h1>LONGITUD</h1>
+            
+            <div class="text">
+
+                <label for="long"><p>CADENA 1</p></label>
+                <input type="text" id="long">
+                <br>
+
+                <button type="button" onclick="LongFunction()">GO!</button>
+
+                <p id="long-output"></p>
+            </div>
+        </div>
+
+        <div class="down-left">
+             <h1>REEMPLAZAR</h1>
+            
+            <div class="text">
+
+                <label for="remp"><p>CADENA 1</p></label>
+                <input type="text" id="remp">
+
+                <label for="subremp1"><p>SUBCADENA 1</p></label>
+                <input type="text" id="subremp1">
+
+                <button type="button" onclick="RempFunction()">GO!</button>
+
+                <label for="subremp2"><p>SUBCADENA 2</p></label>
+                <input type="text" id="subremp2">
+
+                <p id="remp-output"></p>
+                
+
+            </div>
+        </div>
+
+        <div class="down-right">
+            <h1>DIVIDIR</h1>
+            
+            <div class="text">
+
+                <label for="divid1"><p>CADENA 1</p></label>
+                    <input type="text" id="divid1">
+                    
+                    
+                    <label for="divid2"><p>SEPARADOR</p></label>
+                    <input type="text" id="divid2">
+                    
+                    <button type="button" onclick="DividFunction()">GO!</button>
+    
+                    <p id="divid-output"></p>
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+
+    <script src="JS/ej3.js"></script>
+</body>
+</html>
